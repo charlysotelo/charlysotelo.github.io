@@ -282,3 +282,9 @@ svg { display: block; }
 .art-game .corridor .faint { opacity: .25; }
 .art-game .beam { fill: var(--accent); opacity: .14; }
 .art-game .glow { fill: var(--accent); opacity: .85; filter: drop-shadow(0 0 10px var(--accent)); }
+
+/* Radio card art: a noisy 16-QAM constellation */
+.art-radio { background: radial-gradient(55% 75% at 50% 50%, var(--accent-soft), transparent 70%), var(--bg-alt); }
+.art-radio .axis { stroke: var(--line); stroke-width: 1.5; fill: none; }
+.art-radio .rx circle { fill: var(--accent); opacity: .55; }
+.art-radio .ideal circle { fill: none; stroke: var(--ink); stroke-width: 1.4; opacity: .5; }
