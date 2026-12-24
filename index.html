@@ -55,7 +55,7 @@
       <div class="wrap hero-in">
         <p class="hello reveal">Hi, I'm Charly.</p>
         <h1 id="hero-title" class="reveal">I build infrastructure, developer tooling and AI agents, with a soft spot for <span class="hl">physics and scientific computing</span>.</h1>
-        <p class="lede reveal">Software engineer. Kubernetes and platform work by day; numerical code, Model Context Protocol servers and odd experiments by night.</p>
+        <p class="lede reveal">Software engineer. Kubernetes and platform work by day; numerical code, AI agents and game mods by night.</p>
         <div class="cta reveal">
           <a class="btn primary" href="#projects">See my work
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
@@ -85,13 +85,13 @@
         <div class="about-text reveal">
           <h2 id="about-title">About</h2>
           <p>I'm a software engineer who likes the places where systems meet: cloud infrastructure and developer tooling on one side, scientific computing and physics on the other.</p>
-          <p>Day to day that means Kubernetes, GitOps-style deployments and reproducible development environments. On my own time I write numerical code, give AI agents real tools through the <a href="https://modelcontextprotocol.io">Model Context Protocol</a>, and contribute to open specs in the agent ecosystem.</p>
+          <p>Day to day that means Kubernetes, GitOps-style deployments and reproducible development environments. On my own time I write numerical code, give AI agents real tools through the <a href="https://modelcontextprotocol.io">Model Context Protocol</a>, contribute to open specs in the agent ecosystem, and keep a soft spot for game development from my time on Underhell and Black Mesa.</p>
           <p>I care most about the work that makes other engineers faster: clear interfaces, dependable platforms, and tools that remove a step instead of adding one.</p>
         </div>
         <div class="toolbox reveal">
           <div class="tool-group">
             <h3>Languages</h3>
-            <ul class="chips"><li>Go</li><li>Python</li><li>JavaScript</li><li>Bash</li></ul>
+            <ul class="chips"><li>Go</li><li>Python</li><li>C++</li><li>JavaScript</li><li>Bash</li></ul>
           </div>
           <div class="tool-group">
             <h3>Platform</h3>
@@ -104,6 +104,10 @@
           <div class="tool-group">
             <h3>Science</h3>
             <ul class="chips"><li>Numerical methods</li><li>Quantum computing</li><li>Jupyter</li><li>WebGL and three.js</li></ul>
+          </div>
+          <div class="tool-group">
+            <h3>Games</h3>
+            <ul class="chips"><li>Source engine</li><li>Game development</li></ul>
           </div>
         </div>
       </div>
@@ -160,30 +164,31 @@
           </article>
 
           <article class="card feature reveal">
-            <div class="card-art art-mcp" aria-hidden="true">
+            <div class="card-art art-game" aria-hidden="true">
               <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
-                <g class="node"><rect x="24" y="64" width="72" height="52" rx="12"/><circle cx="60" cy="84" r="7"/><path d="M48 104h24"/></g>
-                <g class="node"><rect x="124" y="64" width="72" height="52" rx="12"/><path d="M142 82h36M142 92h28M142 102h32"/></g>
-                <g class="node"><rect x="224" y="56" width="76" height="52" rx="8"/><path d="M250 120h24M262 108v12"/></g>
-                <path class="wire" d="M96 90h28M196 90h28"/>
-                <circle class="pulse p1" cx="110" cy="90" r="4"/><circle class="pulse p2" cx="210" cy="90" r="4"/>
+                <g class="corridor">
+                  <path d="M0 0 L120 62 M320 0 L200 62 M0 180 L120 118 M320 180 L200 118"/>
+                  <rect x="120" y="62" width="80" height="56"/>
+                  <rect x="80" y="41" width="160" height="98" class="faint"/>
+                  <rect x="40" y="21" width="240" height="138" class="faint"/>
+                </g>
+                <path class="beam" d="M160 180 L128 72 L192 72 Z"/>
+                <circle class="glow" cx="160" cy="90" r="10"/>
               </svg>
             </div>
             <div class="card-body">
-              <p class="kind">AI agents · MCP server</p>
-              <h3><a href="https://github.com/charlysotelo/mcp-roku-control">MCP Roku Control</a></h3>
-              <p>An MCP server that lets AI assistants drive Roku TVs on the local network through Roku's External Control Protocol. Builds on Aaron Goldsmith's mcp-remote-control with SSDP auto-discovery, a subnet-scan fallback, and a fix for connection-pool exhaustion in the scanner.</p>
-              <ul class="tags"><li>Python</li><li>Model Context Protocol</li><li>Networking</li></ul>
-              <p class="links"><a href="https://github.com/charlysotelo/mcp-roku-control">Source</a></p>
+              <p class="kind">Game development · Source engine</p>
+              <h3>Underhell</h3>
+              <p>Lead software developer on Underhell, a Source engine mod. The project is no longer in development.</p>
+              <ul class="tags"><li>C++</li><li>Source engine</li><li>Game development</li></ul>
             </div>
           </article>
 
           <article class="card reveal">
-            <p class="kind">Open source · Spec proposal</p>
-            <h3><a href="https://github.com/Agent-Card/ai-catalog/issues/150">AI Catalog: Git directories as sources</a></h3>
-            <p>A proposal to the AI Catalog specification so a catalog entry can point at a directory inside a Git repository, with alternative designs drafted on my fork.</p>
-            <ul class="tags"><li>Specs</li><li>AI agents</li><li>Git</li></ul>
-            <p class="links"><a href="https://github.com/Agent-Card/ai-catalog/issues/150">Proposal</a><a href="https://github.com/charlysotelo/ai-catalog">Fork</a></p>
+            <p class="kind">Game development · Source engine</p>
+            <h3>Black Mesa</h3>
+            <p>I also worked on Black Mesa, the Source engine remake of the original Half-Life.</p>
+            <ul class="tags"><li>Source engine</li><li>Game development</li></ul>
           </article>
 
           <article class="card reveal">
@@ -205,13 +210,6 @@
             <h3><a href="https://github.com/charlysotelo/Quantum-Computation-and-Quantum-Information-Solutions">Quantum computation solutions</a></h3>
             <p>Worked solutions to exercises from Nielsen and Chuang's <cite>Quantum Computation and Quantum Information</cite>, in Jupyter inside a dev container.</p>
             <ul class="tags"><li>Quantum computing</li><li>Jupyter</li></ul>
-          </article>
-
-          <article class="card reveal">
-            <p class="kind">Systems · OpenBSD</p>
-            <h3><a href="https://github.com/charlysotelo/tmuxWM">tmuxWM</a></h3>
-            <p>A tmux-based window manager I ran as my primary WM on OpenBSD on a ThinkPad X220.</p>
-            <ul class="tags"><li>tmux</li><li>OpenBSD</li><li>Window managers</li></ul>
           </article>
 
           <article class="card reveal">

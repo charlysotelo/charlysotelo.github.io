@@ -275,3 +275,10 @@ svg { display: block; }
   .js .reveal { opacity: 1; transform: none; }
   .card:hover, .btn:hover, .socials a:hover { transform: none; }
 }
+
+/* Game card art: a corridor in one-point perspective with a flashlight beam */
+.art-game { background: radial-gradient(60% 70% at 50% 50%, var(--accent-soft), transparent 70%), var(--bg-alt); }
+.art-game .corridor path, .art-game .corridor rect { fill: none; stroke: var(--muted); stroke-width: 1.5; opacity: .55; }
+.art-game .corridor .faint { opacity: .25; }
+.art-game .beam { fill: var(--accent); opacity: .14; }
+.art-game .glow { fill: var(--accent); opacity: .85; filter: drop-shadow(0 0 10px var(--accent)); }
