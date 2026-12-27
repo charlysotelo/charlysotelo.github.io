@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Charly Sotelo · Software engineer</title>
-  <meta name="claude:search" content="Personal portfolio site for a software engineer. A full-screen interactive 3D point-cloud wave you can disturb with your cursor sits behind the intro, followed by an about section, a grid of open-source projects and contact links. Dark and light themes with a green accent; resembles a modern developer portfolio or personal homepage.">
+  <meta name="claude:search" content="Personal portfolio site for a software engineer. A full-screen interactive 3D point-cloud wave you can disturb with your cursor sits behind the intro, followed by an about section, a grid of open-source projects, a smaller grid of explorations with live demos, and contact links. Dark and light themes with a green accent; resembles a modern developer portfolio or personal homepage.">
   <meta name="description" content="Charly Sotelo is a software engineer working across cloud infrastructure, developer tooling, AI agents and scientific computing.">
   <meta name="theme-color" content="#090d10" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f5f7f2" media="(prefers-color-scheme: light)">
@@ -37,6 +37,7 @@
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#explorations">Explorations</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -216,12 +217,34 @@
             <p>A dozen published Dev Container Features for platform work: kubectl, kustomize, helmfile, talosctl, minikube, protoc, just, Atuin and more.</p>
             <ul class="tags"><li>Dev Containers</li><li>Kubernetes</li><li>Shell</li></ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="explorations" aria-labelledby="explorations-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <h2 id="explorations-title">Explorations</h2>
+            <p class="sec-lede">Focused builds I make to learn a subject properly or keep a skill sharp. Several run right in the browser.</p>
+          </div>
+        </div>
+
+        <div class="grid two">
+          <article class="card reveal">
+            <p class="kind">Interactive explainer · SQL</p>
+            <h3><a href="/sql-chained-joins/">Chained joins, step by step</a></h3>
+            <p>Runs a query with two chained inner joins one row at a time, so you can watch rows match, get copied and drop out, and compare join orders. Built alongside <cite>Designing Data-Intensive Applications</cite>.</p>
+            <ul class="tags"><li>JavaScript</li><li>SQL</li><li>Web Animations</li></ul>
+            <p class="links"><a class="live" href="/sql-chained-joins/">Try it <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a href="https://github.com/charlysotelo/sql-chained-joins">Source</a></p>
+          </article>
 
           <article class="card reveal">
             <p class="kind">Browser app · Chess</p>
-            <h3><a href="https://github.com/charlysotelo/chess-premove-trainer">Premove trainer</a></h3>
-            <p>A drill for chess premoves: queue moves during the opponent's turn and finish the mate before your clock runs out. King-and-queen, reset-mate and custom FEN scenarios.</p>
+            <h3><a href="/chess-premove-trainer/">Premove trainer</a></h3>
+            <p>A drill for chess premoves: queue moves during the opponent's turn and finish the mate before your clock runs out. King-and-queen, king-and-rook, reset-mate and custom FEN scenarios.</p>
             <ul class="tags"><li>JavaScript</li><li>chessboard.js</li></ul>
+            <p class="links"><a class="live" href="/chess-premove-trainer/">Try it <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a href="https://github.com/charlysotelo/chess-premove-trainer">Source</a></p>
           </article>
 
           <article class="card reveal">
