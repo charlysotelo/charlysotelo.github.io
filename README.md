@@ -4,7 +4,7 @@ Source for <https://charlysotelo.github.io/>, served by GitHub Pages straight fr
 
 | File | What it does |
 | --- | --- |
-| `index.html` | All page content: hero, about, projects, contact |
+| `index.html` | All page content: hero, about, projects, explorations, contact |
 | `styles.css` | Layout, light and dark themes, motion |
 | `main.js` | Theme toggle, scroll reveals, and the interactive point-cloud hero (three.js, loaded from jsDelivr) |
 
